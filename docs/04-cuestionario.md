@@ -11,7 +11,8 @@ B. Un error que ocurre cuando el resultado no coincide con lo esperado, pero el 
 C. Un error de conexion a internet.  
 D. Un error exclusivo de CSS.
 
-Respuesta:
+Respuesta: A
+A. Un error que ocurre cuando el codigo esta mal escrito.
 
 
 
@@ -22,7 +23,8 @@ B. Consola.
 C. Marcadores.  
 D. Descargas.
 
-Respuesta:
+Respuesta: B
+B. Consola.
 
 
 
@@ -33,7 +35,8 @@ B. Que no existe un elemento con ese ID o no esta disponible en ese momento.
 C. Que JavaScript no permite botones.  
 D. Que el navegador no soporta HTML.
 
-Respuesta:
+Respuesta: B
+B. Que no existe un elemento con ese ID o no esta disponible en ese momento.
 
 
 
@@ -44,7 +47,8 @@ B. Borra todos los datos del navegador.
 C. Cierra la consola.  
 D. Cambia el color del formulario.
 
-Respuesta:
+Respuesta: A
+A. Evita que el formulario recargue o envie la pagina automaticamente.
 
 
 
@@ -55,7 +59,8 @@ B. Ignorar los mensajes de consola.
 C. Corregir una cosa, probar y documentar.  
 D. Borrar todo el archivo.
 
-Respuesta:
+Respuesta: C
+C. Corregir una cosa, probar y documentar.
 
 
 
@@ -66,7 +71,8 @@ B. `table`.
 C. `body`.  
 D. `src`.
 
-Respuesta:
+Respuesta: A
+A. `if`.
 
 
 
@@ -77,7 +83,8 @@ B. `alert`.
 C. `placeholder`.  
 D. `href`.
 
-Respuesta:
+Respuesta: A
+A. `for`.
 
 
 
@@ -93,7 +100,8 @@ B. Que el HTML se borre.
 C. Que el CSS no cargue.  
 D. Ningun problema posible.
 
-Respuesta:
+Respuesta: A
+A. Que `nota` se trate como texto y no como numero.
 
 
 
@@ -104,7 +112,8 @@ B. `==`
 C. `===`  
 D. `=>`
 
-Respuesta:
+Respuesta: C
+C. `===`
 
 
 
@@ -121,7 +130,8 @@ B. Falta una etiqueta HTML.
 C. Sobra la palabra edad.  
 D. No se puede usar `if`.
 
-Respuesta:
+Respuesta: A
+A. Falta un parentesis de cierre.
 
 
 
@@ -129,28 +139,38 @@ Respuesta:
 
 ### 11. Explica con tus palabras que es depurar codigo.
 
-Respuesta:
+
+Respuesta: Depurar es el proceso sistemático de detectar, diagnosticar y corregir errores en el código. Implica reproducir fallos, leer mensajes de la consola, formular hipótesis, aplicar correcciones y verificar resultados.
+Depurar codigo es revisar un programa paso a paso para encontrar por que no se comporta como se espera, identificar el error y probar la solucion hasta que funcione correctamente.
 
 
 
 ### 12. Cual es la diferencia entre un error de sintaxis y un error logico?
 
-Respuesta:
+
+Respuesta: Un error de sintaxis ocurre cuando el código no cumple las reglas del lenguaje y evita que el programa se ejecute; un error lógico ocurre cuando el código se ejecuta pero produce resultados incorrectos.
+Un error de sintaxis impide que JavaScript lea el archivo porque hay una escritura incorrecta, mientras que un error logico permite ejecutar el codigo pero produce resultados equivocados.
 
 
 
 ### 13. Por que es importante documentar los errores encontrados?
 
-Respuesta:
+
+Respuesta: Porque permite rastrear cómo surgió el fallo, qué pruebas se hicieron y justificar la solución; facilita reproducibilidad y evaluación técnica.
+Porque deja evidencia del proceso, ayuda a recordar que se corrigio, facilita explicar el trabajo al docente y permite repetir la solucion si aparece el mismo problema en otro proyecto.
 
 
 
 ### 14. Describe una prueba que realizaste para comprobar que el sistema funcionaba.
 
-Respuesta:
+
+Respuesta: Probé el formulario con datos válidos e inválidos (edad, nota, asistencia) y verifiqué que: la página no recarga, los mensajes de error aparecen y los registros válidos se agregan a la tabla.
+Primero valide un registro aprobado con nota 4.2 y asistencia 92, y luego cargue los casos de prueba para confirmar que la tabla, el resumen y los estados academicos se actualizaban correctamente.
 
 
 
 ### 15. Que relacion tiene el control de flujos con la validacion de formularios?
 
-Respuesta:
+
+Respuesta: El control de flujos determina qué validaciones se ejecutan y en qué orden; `if`, `else if` y `switch` permiten clasificar estados y tomar decisiones según los datos del formulario.
+El control de flujos decide que hacer con cada dato. En una validacion de formulario permite aceptar informacion correcta, rechazar la incorrecta y clasificar al estudiante segun sus resultados.
